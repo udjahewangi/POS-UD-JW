@@ -15,3 +15,7 @@ Untuk update, naikkan VERSION di web/sw.js lalu push, tutup semua tab/jendela ap
 Bukan aplikasi native; source Android/iOS/Windows/macOS tersedia dalam ZIP Semua-Platform yang terpisah. Alamat GitHub Pages belum diterbitkan pada penyerahan ini.
 
 Pengembang Bolangcorp.
+
+
+## Nama instalasi PWA
+Nama aplikasi yang dipasang: **POS UD JAHEWANGI**. Upload versi ini ke repositori/domain yang sama, tunggu deployment selesai, lalu tutup semua jendela PWA dan buka ulang saat online. Nama ikon yang sudah terpasang dapat menunggu pembaruan browser. Pada iPhone, nama pintasan lama mungkin harus diedit/dibuat ulang; isi nama POS UD JAHEWANGI saat Tambahkan ke Layar Utama. Backup data dahulu dan jangan hapus data situs. Perubahan nama tidak mengubah scope, identitas PWA atau kunci data lokal. Atribusi pengembang Bolangcorp tetap.
