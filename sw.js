@@ -1,8 +1,8 @@
 /* Increment VERSION when publishing changed assets. Owner data is in localStorage, not this cache. */
-const VERSION = 'pos-bolangcorp-shell-4.2.1-2';
+const VERSION = 'pos-bolangcorp-shell-4.2.2-1';
 const ROOT = new URL('./', self.location).href;
 const CACHE = VERSION + ':' + ROOT;
-const FILES = ['./','./index.html','./pwa.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-maskable-512.png','./icons/apple-touch-icon.png'];
+const FILES = ['./','./index.html','./pwa.js','./purchase-payments.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-maskable-512.png','./icons/apple-touch-icon.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES.map(p => new URL(p, ROOT).href))));
   // No forced skipWaiting: let current forms finish before replacing the shell.
