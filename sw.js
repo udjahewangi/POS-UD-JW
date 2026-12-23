@@ -1,5 +1,5 @@
 /* Increment VERSION when publishing changed assets. Owner data is in localStorage, not this cache. */
-const VERSION = 'pos-bolangcorp-shell-4.2.3-1';
+const VERSION = 'pos-bolangcorp-shell-4.2.4-1';
 const ROOT = new URL('./', self.location).href;
 const CACHE = VERSION + ':' + ROOT;
 const FILES = ['./','./index.html','./pwa.js','./purchase-payments.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-maskable-512.png','./icons/apple-touch-icon.png'];
